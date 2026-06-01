@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "wot-ui": {
+      "command": "pnpm",
+      "args": ["exec", "wot", "mcp"]
+    }
+  }
+}

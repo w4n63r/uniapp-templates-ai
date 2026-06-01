@@ -1,0 +1,30 @@
+# Dependencies
+node_modules/
+
+# Build output
+unpackage/
+dist/
+
+# IDE
+.hbuilderx/
+.idea/
+.vscode/*
+!.vscode/settings.json
+!.vscode/extensions.json
+!.vscode/tasks.json
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+npm-debug.log*
+
+# Local env files
+.env.local
+.env.*.local
+
+# Temp files
+*.temp
+*.tmp
